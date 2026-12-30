@@ -1,0 +1,35 @@
+{
+  "name": "rebateseal-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && node build.mjs",
+    "test": "node --test --experimental-test-isolation=none tests/*.test.mts && node test.mjs && node live-test.mjs",
+    "verify": "node verify.mjs",
+    "preview": "node preview.mjs",
+    "participant": "node participant.mjs",
+    "test:participant": "node participant-test.mjs && node trial-test.mjs",
+    "replay": "node replay.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.0",
+    "@zama-fhe/sdk": "3.10.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "viem": "2.58.15"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.10.3",
+    "esbuild": "0.25.12",
+    "typescript": "7.1.2"
+  }
+}

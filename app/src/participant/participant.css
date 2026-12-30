@@ -1,0 +1,64 @@
+header .top {
+  color: white;
+  display: flex;
+  gap: 16px;
+  font-size: 17px;
+}
+.participant {
+  max-width: 850px;
+  margin-block: 42px;
+}
+.participant h1 {
+  margin-bottom: 22px;
+}
+.participant .actions {
+  display: flex;
+}
+.participant .actions [aria-pressed] {
+  transition: none;
+}
+.participant .actions [aria-pressed="true"] {
+  background: #102f33;
+  color: white;
+}
+.participant select {
+  max-width: 100%;
+  padding: 8px;
+  display: block;
+  margin-top: 6px;
+}
+.participant fieldset {
+  min-width: 0;
+}
+.participant .results {
+  padding: 20px;
+  background: var(--soft);
+  border-left: 3px solid var(--teal);
+  margin: 18px 0 6px;
+  line-height: 1.65;
+}
+.participant .btn {
+  white-space: normal;
+  max-width: 100%;
+}
+.participant code {
+  overflow-wrap: anywhere;
+  font:
+    14px Ledger,
+    monospace;
+}
+
+.participant .form code {
+  word-break: break-all;
+}
+.participant .form {
+  max-width: 100%;
+}
+.participant .form details {
+  max-height: 240px;
+  overflow: auto;
+}
+.participant .form .results .btn {
+  display: inline-flex;
+  margin-right: 8px;
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="954" viewBox="0 0 1440 954" role="img" aria-labelledby="title desc">
+<title id="title">RebateSeal · Confidential rebate settlement</title>
+<desc id="desc">A supplier and three distributors send encrypted inputs with proofs into an isolated period created by RecoveryFactory. RecoveryPool computes obligations under Zama FHE and uses actual confidential token receipts. The supplier gets filtered results, each distributor gets its own results and the public gets metadata and the coverage decision. The review app can read public records. Practice uses local arithmetic.</desc>
+<style>
+ text{font-family:Lato,Arial,sans-serif;font-size:23px;fill:#152e32}
+ .head{font-size:34px;font-weight:700;fill:white}
+ .num,.k,.white{font-family:'DejaVu Sans Mono',monospace;font-size:18px;font-weight:600;fill:#006754;letter-spacing:1px}
+ .white{fill:#bce6d6}
+ .ttl{font-size:27px;font-weight:700}
+ .note{font-size:21px;fill:#405e61}
+ .panel{fill:#fff;stroke:#b7cbc4;stroke-width:1.5}
+ .path{stroke:#006754;stroke-width:3;fill:none}
+ .tip{fill:#006754}
+</style>
+<rect width="1440" height="954" fill="#f5f8f6"/>
+<rect width="1440" height="90" fill="#102f33"/>
+<text x="40" y="57" class="head">RebateSeal  /  Confidential rebate settlement</text>
+<text x="1398" y="53" class="white" text-anchor="end">BSC TESTNET  ·  CHAIN 97</text>
+<text x="40" y="132" class="k">01   INPUTS  /  ZAMA SDK</text>
+<text x="960" y="132" class="k">PERIOD ISOLATION</text>
+<rect x="40" y="151" width="440" height="134" class="panel"/>
+<rect x="500" y="151" width="440" height="134" class="panel"/>
+<rect x="960" y="151" width="440" height="134" class="panel"/>
+<text x="63" y="189" class="ttl">Supplier</text>
+<text x="63" y="227">Encrypted shipments and deposit</text>
+<text x="63" y="260" class="note">Public terms, caps and deadlines</text>
+<text x="523" y="189" class="ttl">Three distributors</text>
+<text x="523" y="227">Each submits encrypted sales</text>
+<text x="523" y="260" class="note">One report per address per period</text>
+<text x="983" y="189" class="ttl">RecoveryFactory</text>
+<text x="983" y="227">Creates a separate pool</text>
+<text x="983" y="260" class="note">Unique supplier and period pair</text>
+<path class="path" d="M155 285V348 M556 285V348 M1180 285V316H863V348"/>
+<path class="tip" d="M148 342h14l-7 13z M549 342h14l-7 13z M856 342h14l-7 13z"/>
+<text x="177" y="324" class="note">Input + proof</text>
+<text x="578" y="324" class="note">Input + proof</text>
+<rect x="40" y="356" width="900" height="204" fill="#e1f0e9" stroke="#006754" stroke-width="2"/>
+<text x="64" y="392" class="k">02   RECOVERYPOOL  /  ZAMA FHE</text>
+<text x="64" y="437" class="ttl">Compute once. Retry only the unpaid balance.</text>
+<text x="64" y="481">Eligible units = minimum of sales, shipment and cap</text>
+<text x="64" y="519">Validate transfers before releasing a total or refund.</text>
+<rect x="1060" y="356" width="340" height="204" class="panel"/>
+<text x="1082" y="392" class="k">ERC-7984</text>
+<text x="1082" y="437" class="ttl">cUSDCMock</text>
+<text x="1082" y="478">Confidential transfers</text>
+<text x="1082" y="515" class="note">Actual amounts moved</text>
+<path class="path" d="M940 436H1050 M1060 495H950"/>
+<path class="tip" d="M1045 429v14l13-7z M955 488v14l-13-7z"/>
+<text x="1000" y="421" class="note" text-anchor="middle">Request</text>
+<text x="1000" y="482" class="note" text-anchor="middle">Receipt</text>
+<path class="path" d="M489 560V592 M260 630V592H1180V630 M720 592V630"/>
+<path class="tip" d="M253 624h14l-7 13z M713 624h14l-7 13z M1173 624h14l-7 13z"/>
+<rect x="40" y="638" width="440" height="148" class="panel"/>
+<rect x="500" y="638" width="440" height="148" class="panel"/>
+<rect x="960" y="638" width="440" height="148" class="panel"/>
+<text x="63" y="676" class="k">03   SUPPLIER ACCESS</text>
+<text x="63" y="718">Credit, filtered statement,</text>
+<text x="63" y="754">entitlement and actual returns</text>
+<text x="523" y="676" class="k">DISTRIBUTOR ACCESS</text>
+<text x="523" y="718">Own eligible units, rate, due,</text>
+<text x="523" y="754">receipts, paid and unpaid amounts</text>
+<text x="983" y="676" class="k">PUBLIC  /  RPC</text>
+<text x="983" y="718">Roster, terms, stages, activity</text>
+<text x="983" y="754">and proven funding decision</text>
+<path d="M40 820H1400" stroke="#adbfba" stroke-width="2"/>
+<text x="40" y="860" class="k">EXPLORE REBATESEAL</text>
+<text x="40" y="896">Recorded cases and local practice.</text>
+<text x="40" y="928" class="note">Synthetic settlements recorded on 26 December 2026.</text>
+<text x="738" y="860" class="k" style="fill:#92500d">LIVE TESTNET  /  CHAIN 97</text>
+<text x="738" y="896">Verify pools, grants and confirmations.</text>
+<text x="738" y="928" class="note">Optional wallet for roles and public asset checks.</text>
+</svg>
