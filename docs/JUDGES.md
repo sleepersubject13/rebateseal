@@ -1,5 +1,11 @@
 # Judge walkthrough
 
+## Watch the four-wallet settlement
+
+[Watch the December 31 trial](https://www.youtube.com/watch?v=z3UxjRAJJEg) or [jump to the private receipts](https://www.youtube.com/watch?v=z3UxjRAJJEg&t=131s). Compare 999 and 1,000 eligible units. The first earned no rebate and the second earned 200 mock tokens. The [settlement breakdown](EVIDENCE.md#december-31-2026--four-wallet-trial) shows how the three receipts reconcile with the supplier's statement.
+
+## Explore the recorded cases
+
 Allow about three minutes. No wallet, gas, faucet or operator access is required. The public routes are also available in the [local preview](../README.md#local-installation).
 
 1. Open **Explore RebateSeal**. In Q4, the recorded deposit equals aggregate rebates plus returns. Open **Transaction receipts** for the 21 calls in this period and **Shared setup** for the four initial transactions. The [evidence notes](EVIDENCE.md) explain where the amounts came from.
@@ -22,6 +28,6 @@ A new address has public access. **Check assets** reads public tBNB, USDCMock an
 
 ## Execution boundary
 
-A new settlement needs one supplier, three distinct distributors, gas and mock assets. The supplier wraps USDCMock, authorizes the pool temporarily and deposits cUSDCMock. Each participant must use their own address. Run the separate loopback client from the public source for a trial with fresh test accounts. It never runs on the hosted origin. The recorded on-chain settlements ran through an SDK client. The new participant workflow has been tested with intercepted transactions and simulated SDK replies only.
+A new settlement needs one supplier, three distinct distributors, gas and mock assets. The supplier wraps USDCMock, authorizes the pool temporarily and deposits cUSDCMock. Each participant must use their own address. Run the separate loopback client from the public source for a trial with fresh test accounts. It never runs on the hosted origin. The three cases in Explore came from the December 26 SDK runs. The December 31 trial used the [participant workspace](PARTICIPANTS.md#independent-bsc-testnet-trial) with real wallet confirmations on BSC Testnet. The automated browser tests still use intercepted requests and simulated SDK responses.
 
 If an RPC check fails, verify the network and clock, refresh once, then use the [explorer links](RECEIPTS.md). Recorded cases and local practice remain available during RPC outages.
