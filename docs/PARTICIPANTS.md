@@ -37,7 +37,7 @@ The report count runs from zero to three in A, B, C order. Fill modes 0, 1, 2 an
 
 ## Independent BSC Testnet trial
 
-**This option can send real testnet transactions.** The four-profile flow has been exercised with intercepted requests. A complete run with native wallet confirmations and live Zama proofs is still unverified. This is a new period on the existing chain 97 factory. The demo accounts and historical periods are excluded. Use dedicated, empty test addresses, no real assets and only synthetic data.
+**This option can send real testnet transactions.** The [December 31, 2026 trial](https://www.youtube.com/watch?v=z3UxjRAJJEg) used four wallets to complete a settlement on BSC Testnet, from funding verification through private receipt checks. Your trial creates a new period on the existing chain 97 factory. The demo accounts and historical periods are excluded. Use dedicated, empty test addresses, no real assets and only synthetic data.
 
 1. Use four separate browser profiles or devices with their own loopback server and an injected EIP-1193 wallet. Each participant controls one account. Select BSC Testnet, chain 97. Each must have tBNB for fees. The 0.2 gwei legacy bid, gas caps and 10% simulation headroom are enforced by the client. A gas price above the bid blocks preparation. The client never distributes gas. Use a recent desktop Chromium browser with Web Locks and WASM.
 2. Choose **BSC Testnet trial**. Read the data notice. Select **Connect one test account**. Share exactly one address per profile. Never supply keys to the app. A hidden tab, account change, network change or disconnect ends the session. Keep each page in its own visible window during requests.
