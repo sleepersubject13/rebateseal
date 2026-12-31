@@ -2,11 +2,11 @@
 
 RebateSeal calculates distributor rebates on encrypted sales and shipment quantities using Zama fully homomorphic encryption (FHE). The contracts run on BNB Smart Chain Testnet with mock tokens. The web app lets you inspect recorded settlements, check public contract state and try the calculation locally.
 
-[Run a settlement](docs/PARTICIPANTS.md) · [Judge walkthrough](docs/JUDGES.md) · [Testnet evidence](docs/EVIDENCE.md) · [Hosting](docs/HOSTING.md)
+[Watch the BSC Testnet demo](https://www.youtube.com/watch?v=z3UxjRAJJEg) · [Run a settlement](docs/PARTICIPANTS.md) · [Judge walkthrough](docs/JUDGES.md) · [Testnet evidence](docs/EVIDENCE.md) · [Hosting](docs/HOSTING.md)
 
 **Explore RebateSeal** presents three recorded settlements and a separate interactive simulation. **Live Testnet** reads the deployed contracts, compares Zama permissions and tracks confirmed transactions. A wallet is optional for role and balance checks. Neither public route requests signatures or submits transactions.
 
-**Participant workspace** runs the Solidity pool on a local FHEVM test host with user-selected sales and payment outcomes. A separate opt-in BSC Testnet trial prepares Zama inputs, wallet calls and scoped private reads for four fresh accounts. The client and test fixtures are included in this repository. The browser trial has passed intercepted tests. A fresh settlement through real wallet prompts remains unverified.
+**Participant workspace** runs the Solidity pool on a local FHEVM test host with user-selected sales and payment outcomes. A separate opt-in BSC Testnet trial prepares Zama inputs, wallet calls and scoped private reads for four fresh accounts. The client and test fixtures are included in this repository. On December 31, 2026, one supplier and three distributors completed a settlement using four wallets on BSC Testnet. Private receipts accounted for the full 1,400 mock tokens deposited. Distributors received 440 in rebates, and the supplier recovered the remaining 960.
 
 ## The business problem
 
