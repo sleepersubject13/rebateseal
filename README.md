@@ -2,7 +2,7 @@
 
 RebateSeal calculates distributor rebates on encrypted sales and shipment quantities using Zama fully homomorphic encryption (FHE). The contracts run on BNB Smart Chain Testnet with mock tokens. The web app lets you inspect recorded settlements, check public contract state and try the calculation locally.
 
-[Watch the BSC Testnet demo](https://www.youtube.com/watch?v=z3UxjRAJJEg) · [Run a settlement](docs/PARTICIPANTS.md) · [Judge walkthrough](docs/JUDGES.md) · [Testnet evidence](docs/EVIDENCE.md) · [Hosting](docs/HOSTING.md)
+[Open RebateSeal](https://rebateseal.pages.dev/) · [Live Testnet](https://rebateseal.pages.dev/live/) · [Watch the BSC Testnet demo](https://www.youtube.com/watch?v=z3UxjRAJJEg) · [Run a settlement](docs/PARTICIPANTS.md) · [Judge walkthrough](docs/JUDGES.md) · [Testnet evidence](docs/EVIDENCE.md) · [Hosting](docs/HOSTING.md)
 
 **Explore RebateSeal** presents three recorded settlements and a separate interactive simulation. **Live Testnet** reads the deployed contracts, compares Zama permissions and tracks confirmed transactions. A wallet is optional for role and balance checks. Neither public route requests signatures or submits transactions.
 
