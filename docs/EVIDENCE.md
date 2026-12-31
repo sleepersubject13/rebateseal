@@ -1,5 +1,25 @@
 # BSC Testnet execution and verification
 
+## December 31, 2026 | Four-wallet trial
+
+One supplier and three distributors used the [participant workspace](PARTICIPANTS.md#independent-bsc-testnet-trial) to settle a new period on BSC Testnet (chain 97). They used separate wallets, synthetic sales and mock tokens. The [recording](https://www.youtube.com/watch?v=z3UxjRAJJEg&t=131s) shows the private receipts after both payment passes and both supplier return attempts.
+
+| Reported sales (units) | Eligible units | Rebate rate | Paid (cUSDCMock) | Outstanding |
+|---:|---:|---:|---:|---:|
+| 999 | 999 | 0% | 0 | 0 |
+| 1,000 | 1,000 | 2% | 200 | 0 |
+| 1,200 | 1,200 | 2% | 240 | 0 |
+
+At 1,000 units, the 2% rebate applied to all eligible sales. The [side-by-side receipts](https://www.youtube.com/watch?v=z3UxjRAJJEg&t=146s) show why one more sale changed the rebate by 200 tokens.
+
+The supplier's private statement reconciled the full **1,400 cUSDCMock** deposit. Distributors received 440 in the first pass. The first return sent 960 back to the supplier, leaving zero unreturned. The second payment pass and final return moved zero.
+
+The [pool creation transaction](https://testnet.bscscan.com/tx/0xdc436a03419626cf0c436864fe0bf935ebe7ac3beb8806218422a1d904a82c3a) identifies this period on BSC Testnet. The figures above come from private reads made separately with each participant's wallet. The public explorer does not show those decrypted amounts.
+
+## December 26, 2026 | SDK runs
+
+The **Verify all 54 receipts** check covers only the three cases and shared setup below. The December 31 trial is separate.
+
 On December 26, 2026, an SDK client submitted [54 successful transactions](RECEIPTS.md) on chain 97 using synthetic inputs and mock tokens. Four transactions set up the contracts and assets. The remaining 50 covered three settlement periods. Total gas usage was 41,818,325 at 0.2 gwei per gas, for a fee of 0.008363665 tBNB. The count excludes simulated reverts.
 
 | Case | Transactions | Outcome from authorized reads | Allowed reads | Denied reads |
