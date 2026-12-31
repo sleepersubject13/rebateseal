@@ -8,10 +8,10 @@
 
 Allow about three minutes. No wallet, gas, faucet or operator access is required. The public routes are also available in the [local preview](../README.md#local-installation).
 
-1. Open **Explore RebateSeal**. In Q4, the recorded deposit equals aggregate rebates plus returns. Open **Transaction receipts** for the 21 calls in this period and **Shared setup** for the four initial transactions. The [evidence notes](EVIDENCE.md) explain where the amounts came from.
+1. Open [Explore RebateSeal](https://rebateseal.pages.dev/). In Q4, the recorded deposit equals aggregate rebates plus returns. Open **Transaction receipts** for the 21 calls in this period and **Shared setup** for the four initial transactions. The [evidence notes](EVIDENCE.md) explain where the amounts came from.
 2. Select **Short funding**. The donation increased the balance without increasing supplier credit. Switch to **One report**. Releasing a refund could disclose a payment by subtraction. The statement was withheld and supplier recovery blocked.
 3. Choose **Try the local simulation**. Compare 999 with 1,000 units. At 6,000 reported units the shipment ceiling limits eligibility to 5,500. Choose **Half** to retry the residual. Compare **Distributor A** and **Supplier**, then finish returns. Repeat with **Neither pass** and a positive rebate to leave an unpaid balance. These are visible browser calculations with simulated access rules.
-4. Open **Live Testnet**. A confirmed block and the verified pool ledger should appear. Select distributor A and inspect **Capped shipment**, then **Reported sales**. Among the five checked addresses the shipment grants include the supplier and pool. For the sale, expect distributor A and the pool. No values are decrypted.
+4. Open [Live Testnet](https://rebateseal.pages.dev/live/). A confirmed block and the verified pool ledger should appear. Select distributor A and inspect **Capped shipment**, then **Reported sales**. Among the five checked addresses the shipment grants include the supplier and pool. For the sale, expect distributor A and the pool. No values are decrypted.
 5. Select **Check transaction** to inspect creation. Expand the period history and select a payment call for block inclusion, gas and event details. Try **Find pool** with a creation hash from the [manifest](../deployments/bsc-testnet.json). After both return attempts, inspect the recovery basis. The terminal state alone cannot prove a payout.
 
 ## Reproduce the result
