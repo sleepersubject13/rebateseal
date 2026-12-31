@@ -75,9 +75,11 @@ The [Solidity tests](test/recovery) use a local token double to exercise settlem
 
 The [chain 97 manifest](deployments/bsc-testnet.json) lists the factory, three pools, token contracts, access control contract and period parameters. The factory address is `0x59c92a4f736a858ba80b9ba73982f57ef72904af`.
 
-Select **Check testnet state** for a pool and a sample shipment permission, or **Verify all 54 receipts** for the transaction history. To include deployed bytecode checks, run `cd app && npm run verify` from the repository root. Opening Live Testnet also starts public reads and refreshes the selected snapshot every 30 seconds while visible. These reads expose your IP address and public queries to `bsc-testnet.bnbchain.org`.
+Select **Check testnet state** for a pool and a sample shipment permission, or **Verify all 54 receipts** for the December 26 SDK runs. The [December 31 wallet trial](docs/EVIDENCE.md#december-31-2026--four-wallet-trial) is separate. To include deployed bytecode checks, run `cd app && npm run verify` from the repository root. Opening Live Testnet also starts public reads and refreshes the selected snapshot every 30 seconds while visible. These reads expose your IP address and public queries to `bsc-testnet.bnbchain.org`.
 
 ## Historical execution evidence
+
+The [December 31 trial receipts](docs/EVIDENCE.md#december-31-2026--four-wallet-trial) show the rebate threshold in action. One distributor reported 999 eligible units and earned no rebate. Another reported 1,000 and received 200 mock tokens. [Compare the two receipts in the video](https://www.youtube.com/watch?v=z3UxjRAJJEg&t=146s).
 
 On December 26, 2026, an SDK client executed three synthetic cases on BSC Testnet. In the Q4 case, authorized reads confirmed that 2,840 of 5,000 mock tokens went to distributors and 2,160 returned to the supplier. The other cases demonstrate short funding and statement withholding.
 
