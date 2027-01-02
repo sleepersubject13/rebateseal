@@ -1,0 +1,49 @@
+name: RebateSeal CI
+
+on:
+  push:
+    branches: [main, "test/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.10.1
+      - name: Build contracts and check recorded deployment
+        run: |
+          forge soldeer install
+          forge build
+          node check-build.mjs
+      - name: Run encrypted settlement tests
+        run: forge test
+      - name: Build web app
+        working-directory: app
+        run: |
+          npm ci --ignore-scripts
+          npm run build
+      - name: Run web and participant tests serially
+        working-directory: app
+        run: |
+          npx playwright install --with-deps chromium
+          npm test
+          npm run replay
+          npm run test:participant
